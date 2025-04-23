@@ -2,14 +2,17 @@
 
 ## Repository branches for Fabrication manager v.1:
 
-## Repository branches for Fabrication manager v.2:
+* mobile_robot_control: compas2
+* ur_fabrication_manager: compas2_fhs
+* fabrication_manager: compas2 (or compas2-export)
+* assembly_information_model: compas2
 
-## Grasshopper files:
-
-### Fabrication manager v1: 
+## Grasshopper files for Fabrication manager v1: 
 
 C:\Users\saral\workspace\projects\climate_active_envelopes\rhino\r8_robotic_bricklaying_fabrication-BS.ghx
 
-### Fabrication manager v2: 
+Don't forget to change the server_IP settings to your IPv4:
 
-C:\Users\saral\workspace\projects\climate_active_envelopes\rhino\r8_robotic_bricklaying_fabrication-BS-v2.ghx
+![image](https://github.com/user-attachments/assets/4b024720-0d80-4f96-8ef2-5de4a4864588)
+
+When loading robot from the docker, set the source to local; and when from robot, set to robot.
